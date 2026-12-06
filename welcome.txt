@@ -1,0 +1,6 @@
+Welcome to the collaborative Git project.
+
+This is my first contribution using the fork
+and pull request workflow.
+
+Contributor: Faith
